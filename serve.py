@@ -1,4 +1,4 @@
-import os, sys
+import os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 port = int(os.environ.get("PORT", 3456))
 import http.server
